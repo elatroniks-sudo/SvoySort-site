@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Свой сорт — подходит ли мне этот сорт?</title>
+  <style>
+    body { font-family: -apple-system, "Segoe UI", Roboto, sans-serif; max-width: 760px; margin: 2rem auto; padding: 0 1rem; line-height: 1.55; color: #222; }
+    h1 { font-size: 1.6rem; }
+    h2 { font-size: 1.2rem; margin-top: 1.6rem; }
+    .badge { display: inline-block; padding: .2rem .6rem; border-radius: .4rem; background: #eef; font-size: .85rem; }
+    ul { padding-left: 1.2rem; }
+    footer { margin-top: 2rem; font-size: .85rem; color: #666; border-top: 1px solid #ddd; padding-top: 1rem; }
+  </style>
+</head>
+<body>
+  <h1>Свой сорт</h1>
+  <p class="badge">Рабочее название · MVP</p>
+  <p>Справочное приложение для садоводов-новичков в России: за минуту ответить на два вопроса —
+     «что посадить в моём регионе?» и «подходит ли мне сорт, который я хочу купить?».</p>
+
+  <h2>Идея</h2>
+  <p>Идея — Juliana, 09.12.2026. Владелец проекта — Игорь. Исполнение — вместе с агентом Зая.</p>
+
+  <h2>Источник данных</h2>
+  <p>Официальное издание Государственного реестра селекционных достижений, допущенных к
+     использованию (ФГБУ «Госсорткомиссия»), снимок на 31.05.2024: 27&nbsp;898 записей,
+     598 культур, 12 регионов допуска и 89 субъектов России.</p>
+
+  <h2>Платформа</h2>
+  <p>Начинаем как Mini App внутри Telegram; та же сборка открывается по ссылке в браузере.
+     Бот: <a href="https://t.me/SvoySort_bot">@SvoySort_bot</a>.</p>
+
+  <h2>Статус</h2>
+  <ul>
+    <li>Этап 1 «Данные» — выполнено (reestr.sqlite, 27&nbsp;898 записей).</li>
+    <li>Этап 2 «Регионы» — выполнено (regions.json, 12 регионов, 89 субъектов).</li>
+    <li>Этап 3 «Приложение» — в работе.</li>
+    <li>Публикация публичная — только после письменного ответа Госсорткомиссии.</li>
+  </ul>
+
+  <h2>Документы</h2>
+  <ul>
+    <li><a href="docs/01_Анализ_идеи.md">Анализ идеи</a></li>
+    <li><a href="docs/02_План_и_сроки.md">План и сроки</a></li>
+    <li><a href="docs/03_Техническое_задание.md">Техническое задание</a></li>
+  </ul>
+
+  <footer>
+    По данным Государственного реестра селекционных достижений, допущенных к использованию
+    (ФГБУ «Госсорткомиссия»). Снимок данных: 31.05.2024. Регионы допуска и зоны
+    морозостойкости — ориентир; результат зависит от участка, почвы и ухода.
+  </footer>
+</body>
+</html>
+EOF
+echo created
