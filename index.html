@@ -234,25 +234,25 @@
   @media (max-width: 560px) { .feat { grid-template-columns: 1fr; } }
 
   /* ---------- снимки ---------- */
-  .shots { display: grid; grid-template-columns: repeat(3, 1fr); gap: 26px; align-items: end; }
+  .shots { display: grid; grid-template-columns: repeat(3, 1fr); gap: 26px; align-items: start; }
   .shot { text-align: center; }
   .shot .phone { width: min(250px, 62vw); margin: 0 auto; }
   .shot.light .scr { background-image: var(--bg-l); }
   .shot.dark .scr { background-image: var(--bg-d); }
   .shot figcaption { margin-top: 14px; font-size: .9rem; color: var(--ink-soft); }
   .shot figcaption b { color: var(--ink); display: block; font-size: .95rem; }
-  .shot:nth-child(2) .phone { transform: translateY(-16px); }
   @media (max-width: 900px) {
     .shots { grid-template-columns: 1fr; gap: 34px; }
-    .shot:nth-child(2) .phone { transform: none; }
   }
   .pair { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
   .pair .phone { width: 100%; }
-  .mine .pair { width: min(250px, 62vw); margin: 0 auto; grid-template-columns: 1fr; }
+  .mine .pair { width: 514px; max-width: 100%; margin: 0 auto; }
   .mine .pair .phone { width: 100%; }
 
   /* ---------- свои растения ---------- */
   .mine { display: grid; grid-template-columns: 1fr auto; gap: 44px; align-items: center; }
+  .mine > div:first-child { max-width: 46em; }
+  .mine-lead { margin: 0 0 22px; color: var(--ink-soft); font-size: 1.02rem; }
   .mine ul { margin: 0 0 22px; padding: 0; list-style: none; display: grid; gap: 12px; }
   .mine li { display: flex; gap: 12px; align-items: flex-start; color: var(--ink-soft); }
   .mine li .icon { flex: none; margin-top: 3px; color: var(--leaf); }
@@ -261,7 +261,11 @@
     margin: 26px 0 0; padding: 18px 22px; border-left: 3px solid var(--sage);
     background: var(--card); border-radius: 0 14px 14px 0; color: var(--ink-soft); font-size: .97rem;
   }
-  @media (max-width: 900px) { .mine { grid-template-columns: 1fr; } .mine .phone { width: min(280px, 70vw); margin: 0 auto; } }
+  @media (max-width: 1000px) {
+    .mine { grid-template-columns: 1fr; }
+    .mine .pair { width: min(280px, 70vw); grid-template-columns: 1fr; }
+    .mine .phone { width: 100%; }
+  }
 
   /* ---------- приватность и источник ---------- */
   .duo { display: grid; grid-template-columns: 1fr 1fr; gap: 22px; }
@@ -543,6 +547,10 @@
           <span class="k">Свои растения</span>
           <h2>Поделитесь сортом, который растёт у вас</h2>
         </div>
+        <p class="mine-lead">Будьте первопроходцем в своём регионе: делитесь своим результатом
+          с другими садоводами и помогите им выбрать проверенное. Ваш опыт с регионом и
+          условиями — то, чего нет в официальном реестре; он останется в приложении с пометкой
+          «от садовода». Начните с одного растения — это бесплатно.</p>
         <ul>
           <li><svg class="icon" viewBox="0 0 24 24"><path d="m4 12.5 5 5L20 6.5"/></svg><span><b>Заполните карточку:</b> название, регион, условия, сколько лет растёт. Без ссылок и телефонов.</span></li>
           <li><svg class="icon" viewBox="0 0 24 24"><rect x="4" y="10" width="16" height="10" rx="3"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg><span><b>Сначала — только вам:</b> черновик живёт на устройстве и в облаке Telegram, до 20 штук.</span></li>
@@ -553,7 +561,7 @@
           а хранилища картинок без сервера нет. Фото появятся вместе с сервером.</p>
       </div>
       <div class="shot light rv" style="text-align:center">
-        <div class="pair" style="--bg-l: var(--img-mine-light); --bg-d: var(--img-mine-dark); grid-template-columns: 1fr;">
+        <div class="pair" style="--bg-l: var(--img-mine-light); --bg-d: var(--img-mine-dark);">
           <div class="phone"><div class="scr" style="background-image: var(--bg-l)" role="img" aria-label="Мои растения, светлая тема"></div></div>
           <div class="phone"><div class="scr" style="background-image: var(--bg-d)" role="img" aria-label="Мои растения, тёмная тема"></div></div>
         </div>
